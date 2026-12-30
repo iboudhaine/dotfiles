@@ -1,0 +1,18 @@
+[user]
+    name = Ilyas Boudhaine
+	email = ilyas.boudhaine23@gmail.com
+
+[credential]
+	helper = libsecret
+
+[credential "https://github.com"]
+	username = iboudhaine
+
+[core]
+    editor = nvim
+
+[init]
+	defaultBranch = main
+
+[include]
+	path = ~/.config/git-private/config
